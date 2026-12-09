@@ -1,20 +1,20 @@
 {
-  "name": "pdfrw2",
-  "package": "pdfrw2",
-  "version": "1.0.0",
-  "title": "مكتبة pdfrw2 — مكتبة pdfrw للغة APL للغة APL",
-  "description": "مكتبة pdfrw للغة APL. كلمات عربية للغة APL تلف حزمة pdfrw.",
-  "entry": "pdfrw2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pdfrw2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pdfrw2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pdfrw2"
+ "name": "pdfrw2",
+ "package": "pdfrw2",
+ "version": "1.0.0",
+ "title": "مكتبة pdfrw2 للغة APL",
+ "description": "مكتبة pdfrw للغة APL. كلمات عربية للغة APL تلف حزمة pdfrw.",
+ "entry": "pdfrw2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pdfrw2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pdfrw2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pdfrw2"
 }
